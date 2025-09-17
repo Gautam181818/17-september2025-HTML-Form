@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>HTML Form</title>
+
+        <style>
+            form > fieldset > div{
+                margin-bottom: 20px;
+            }
+            .button{
+                background-color: green;
+                color: #fff;
+                font-size: 1.5em;
+                font-weight: bold;
+            }
+        </style>
+    </head>
+    <body>
+        <form action="">
+            <fieldset>
+                <legend>Personal Details</legend>
+                <div>
+                    <label for="">Salutation</label>
+                    <select name="Salutation">
+                        <option  value=" ">--None--</option>
+                        <option value="mr">Mr.</option>
+                        <option value="mrs">Mrs.</option>
+                </select>
+                </div>
+
+                <div>
+                    <label for="">First name:</label>
+                    <input type="text" name="firstname">
+                </div>
+
+                <div>
+                    <label for="">Last name:</label>
+                    <input type="text" name="lastname">
+                </div>
+
+                <div>
+                    <label for="">Gender:</label>
+                    <label>
+                        <input type="radio" name="gender" value="male"> Male
+                    </label>
+                    <label>
+                        <input type="radio" name="gender" value="female">Female
+                    </label>
+                </div>
+
+                <div>
+                    <label for="">Email:</label>
+                    <input type="email" name="email">
+                </div>
+
+                <div>
+                    <label for="">Date of Birth:</label>
+                    <input type="date" name="dob">
+                </div>
+
+                <div>
+                    <label for="">Address:</label> <br />
+                    <textarea name="address"></textarea>
+                </div>
+                
+                <button name="submit" class="button">Submit</button>
+            </fieldset>
+        </form>
+    </body>
+</html>
